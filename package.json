@@ -20,7 +20,7 @@
     "@types/node": "^26.6.5",
     "svelte": "^5.57.2",
     "svelte-check": "^4.3.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vite": "^8.3.5",
     "vitest": "^5.0.5"
